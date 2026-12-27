@@ -3,9 +3,21 @@
 
 - 🔭 I’m currently working on **AI drone surveillance**
 
+<h3 align="left">Selected projects:</h3>
+
+| Project | What it does | Built with |
+|---|---|---|
+| [LLM-red-teaming-and-evaluation-platform](https://github.com/chaturvedtejas/LLM-red-teaming-and-evaluation-platform) | Holdfast: tests AI chatbots with attacks and shows which ones get through | Python, FastAPI |
+| [AI-Research-Scientist-Agent](https://github.com/chaturvedtejas/AI-Research-Scientist-Agent) | Finds papers, plans an experiment, runs it and writes a report | Python, LangGraph, React |
+| [HengSeng-Sentiment-Price-Prediction-agent](https://github.com/chaturvedtejas/HengSeng-Sentiment-Price-Prediction-agent) | Checks honestly whether social media mood helps to predict a price | Python, machine learning |
+| [AI-Handwriting-Pattern-Analysis-for-Mental-health-detection](https://github.com/chaturvedtejas/AI-Handwriting-Pattern-Analysis-for-Mental-health-detection) | Handwriting study with a careful look at what the data can and cannot show | Python, scikit-learn |
+| [PulseCheck---API-Health-Monitor](https://github.com/chaturvedtejas/PulseCheck---API-Health-Monitor) | Watches web services and sends an alert when one fails | Go, React |
+| [FileFlow-File-Sharing-System](https://github.com/chaturvedtejas/FileFlow-File-Sharing-System) | File storage with accounts, search and share links | Go, React |
+| [NeuroVision-AI](https://github.com/chaturvedtejas/NeuroVision-AI) | Finds people and left-behind bags in camera video | Python, YOLO, React |
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/@chaturved22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@chaturved22" height="30" width="40" /></a>
+<a href="https://x.com/Chaturved22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X profile" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
